@@ -30,13 +30,13 @@
   ###   ●	Close the doors of the 3d printer.
   ###   ●	Open the file from the USB storage and select the Print option.
 
-## Input:
+## Input: 
 
 ### Output:
 
 
-### Name:
-### Register Number:
+### Name: Poovarasan. P
+### Register Number: 26017024
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
